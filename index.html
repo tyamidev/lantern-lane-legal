@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Lane: Block Puzzle</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><a class="brand" data-keep="" href=""><span class="dot"></span>Lantern Lane</a><nav class="langs" aria-label="Language"><button type="button" value="en" lang="en">English</button><button type="button" value="fr" lang="fr">Français</button><button type="button" value="es" lang="es">Español</button><button type="button" value="pt-BR" lang="pt-BR">Português (Brasil)</button><button type="button" value="de" lang="de">Deutsch</button><button type="button" value="it" lang="it">Italiano</button><button type="button" value="tr" lang="tr">Türkçe</button><button type="button" value="id" lang="id">Bahasa Indonesia</button></nav></header>
+<main>
+<article data-lang="en" lang="en">
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">Legal information and help for the game Lantern Lane: Block Puzzle, by TyamiDev.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Privacy policy</a></li><li><a data-keep="terms/" href="terms/">Terms of use</a></li><li><a data-keep="support/" href="support/">Support and contact</a></li></ul>
+</article>
+<article data-lang="fr" lang="fr" hidden>
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">Informations légales et aide pour le jeu Lantern Lane: Block Puzzle, par TyamiDev.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Politique de confidentialité</a></li><li><a data-keep="terms/" href="terms/">Conditions d’utilisation</a></li><li><a data-keep="support/" href="support/">Support et contact</a></li></ul>
+</article>
+<article data-lang="es" lang="es" hidden>
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">Información legal y ayuda para el juego Lantern Lane: Block Puzzle, de TyamiDev.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Política de privacidad</a></li><li><a data-keep="terms/" href="terms/">Condiciones de uso</a></li><li><a data-keep="support/" href="support/">Soporte y contacto</a></li></ul>
+</article>
+<article data-lang="pt-BR" lang="pt-BR" hidden>
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">Informações legais e ajuda para o jogo Lantern Lane: Block Puzzle, da TyamiDev.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Política de privacidade</a></li><li><a data-keep="terms/" href="terms/">Termos de uso</a></li><li><a data-keep="support/" href="support/">Suporte e contato</a></li></ul>
+</article>
+<article data-lang="de" lang="de" hidden>
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">Rechtliche Informationen und Hilfe zum Spiel Lantern Lane: Block Puzzle von TyamiDev.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Datenschutzerklärung</a></li><li><a data-keep="terms/" href="terms/">Nutzungsbedingungen</a></li><li><a data-keep="support/" href="support/">Support und Kontakt</a></li></ul>
+</article>
+<article data-lang="it" lang="it" hidden>
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">Informazioni legali e assistenza per il gioco Lantern Lane: Block Puzzle, di TyamiDev.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Informativa sulla privacy</a></li><li><a data-keep="terms/" href="terms/">Condizioni d’uso</a></li><li><a data-keep="support/" href="support/">Assistenza e contatti</a></li></ul>
+</article>
+<article data-lang="tr" lang="tr" hidden>
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">TyamiDev’in Lantern Lane: Block Puzzle oyunu için yasal bilgiler ve yardım.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Gizlilik politikası</a></li><li><a data-keep="terms/" href="terms/">Kullanım koşulları</a></li><li><a data-keep="support/" href="support/">Destek ve iletişim</a></li></ul>
+</article>
+<article data-lang="id" lang="id" hidden>
+<h1>Lantern Lane: Block Puzzle</h1><p class="lead">Informasi hukum dan bantuan untuk game Lantern Lane: Block Puzzle dari TyamiDev.</p><ul class="cards"><li><a data-keep="privacy/" href="privacy/">Kebijakan privasi</a></li><li><a data-keep="terms/" href="terms/">Ketentuan penggunaan</a></li><li><a data-keep="support/" href="support/">Dukungan dan kontak</a></li></ul>
+</article>
+</main>
+<footer>© 2026 TyamiDev · <a href="mailto:tyamidev@gmail.com">tyamidev@gmail.com</a></footer>
+<script>
+(function(){
+  var langs=["en", "fr", "es", "pt-BR", "de", "it", "tr", "id"], p=new URLSearchParams(location.search).get('lang'), pick='en';
+  var cands=[p].concat(navigator.languages||[navigator.language]);
+  for(var i=0;i<cands.length;i++){var c=(cands[i]||'').toLowerCase();if(!c)continue;
+    var hit=langs.filter(function(l){return l.toLowerCase()===c;})[0]||langs.filter(function(l){return l.split('-')[0]===c.split('-')[0];})[0];
+    if(hit){pick=hit;break;}}
+  function show(l){document.querySelectorAll('[data-lang]').forEach(function(s){s.hidden=s.getAttribute('data-lang')!==l;});
+    document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.value===l);});
+    document.documentElement.lang=l;
+    document.querySelectorAll('a[data-keep]').forEach(function(a){a.href=a.getAttribute('data-keep')+'?lang='+l;});}
+  document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){show(b.value);history.replaceState(null,'','?lang='+b.value);};});
+  show(pick);
+})();
+</script>
+</body></html>
